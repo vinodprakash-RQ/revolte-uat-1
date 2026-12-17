@@ -12,7 +12,8 @@
 }
 
 body {
-  width: min(22rem, 100vw);
+  /* Chrome sizes toolbar popups from their content, not an existing viewport. */
+  width: 320px;
   margin: 0;
   color: var(--ink);
   background: var(--surface);
