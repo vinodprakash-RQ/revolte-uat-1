@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Password Vault (Prototype)",
+  "version": "0.1.0",
+  "description": "Local encrypted vault prototype. Use dummy credentials only.",
+  "minimum_chrome_version": "120",
+  "incognito": "not_allowed",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Password Vault"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none';"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Password Vault</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Local Chrome extension</p>
+        <h1>Password Vault</h1>
+        <p class="notice">Prototype. Use dummy credentials only.</p>
+      </header>
+      <h2 id="view">Loading vault</h2>
+      <p id="status" role="status"></p>
+      <form id="vault-form" hidden>
+        <label for="username">Vault username</label>
+        <input id="username" autocomplete="off" required maxlength="100" />
+        <label for="passphrase">Master passphrase</label>
+        <input
+          id="passphrase"
+          type="password"
+          autocomplete="off"
+          required
+          maxlength="256"
+        />
+        <div id="confirmation-field" hidden>
+          <label for="confirmation">Confirm master passphrase</label>
+          <input
+            id="confirmation"
+            type="password"
+            autocomplete="off"
+            maxlength="256"
+          />
+        </div>
+        <button type="submit" id="submit">Continue</button>
+      </form>
+      <button id="lock" type="button" hidden>Lock vault</button>
+      <button id="retry" type="button" hidden>Try again</button>
+    </main>
+    <script type="module" src="/src/popup.ts"></script>
+  </body>
+</html>
